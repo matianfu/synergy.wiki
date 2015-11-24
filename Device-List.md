@@ -26,8 +26,8 @@ DM Gen 1
 
 DM Gen 2
 
+Kingston
+
 # Wireless Flash Drive/Card Reader (Battery Not Included)
 
 ZSUN
-
-Kingston
